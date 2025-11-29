@@ -24,3 +24,20 @@ DELETE /api/users/1 - Delete the user with id 1
 Fake data source- https://www.mockaroo.com/
 
 Postman - Utility tool for API documentation and testing
+
+
+rm -rf .git    -> command to remove .git from folder
+
+
+Middleware:
+
+Runs on every request and response
+
+Middleware functions are functions that have access to the request object (req) , the response object(res), and the next middleware function in the application request response cycle.
+
+- Execute any code
+- Make changes to req and res object
+- End the request-response cycle
+- Call the next middleware function in the stack
+
+
